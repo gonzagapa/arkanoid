@@ -1,4 +1,7 @@
 export type Category = "ARCADE" | "PUZZLE" | "SHOOTER" | "VERSUS";
+export const CATS = ["TODOS", "ARCADE", "PUZZLE", "SHOOTER", "VERSUS"] as const;
+export type CatFilter = (typeof CATS)[number];
+
 export type CoverId =
   | "cover-bricks"
   | "cover-tetro"
