@@ -6,6 +6,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 "Arcade Vault": online arcade platform to play and compete for highest score (this repo = Arkanoid game). Per README, follows Spec Driven Design (`/spec`, `/spec-impl`) using skills from `Klerith/fernando-skills` (`npx skills@latest add Klerith/fernando-skills`). No `spec/` dir exists yet. Currently still the unmodified create-next-app starter (`app/page.tsx`).
 
+## Skills
+- Usa siempre la skill frontend-design cuando requiras hacer interfaces de usuarios.
+
 ## Commands
 
 - `npm run dev` — dev server (Turbopack)
