@@ -29,7 +29,7 @@ export function GameCard({ game }: { game: Game }) {
       ref={tiltRef}
       href={`/juegos/${game.id}`}
       className="card"
-      style={{ display: "block", color: "inherit", textDecoration: "none" }}
+      style={{ color: "inherit", textDecoration: "none" }}
       onMouseMove={onMove}
       onMouseLeave={onLeave}
     >
