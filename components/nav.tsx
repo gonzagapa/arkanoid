@@ -5,7 +5,15 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 export function Nav() {
-  const pathname = usePathname();
+  return <NavView pathname={usePathname()} />;
+}
+
+// Fallback de Suspense: mismo markup sin estado activo (la ruta aún no se conoce).
+export function NavFallback() {
+  return <NavView pathname="" />;
+}
+
+function NavView({ pathname }: { pathname: string }) {
   const [open, setOpen] = useState(false);
 
   const isSalon = pathname === "/salon";
