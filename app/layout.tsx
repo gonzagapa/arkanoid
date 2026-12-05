@@ -24,7 +24,10 @@ const courier = Courier_Prime({
 });
 
 export const metadata: Metadata = {
-  title: "Arcade Vault · Portal Retro",
+  title: {
+    default: "Arcade Vault · Portal Retro",
+    template: "%s · Arcade Vault",
+  },
   description: "Plataforma arcade online para jugar y competir por el mayor puntaje.",
 };
 

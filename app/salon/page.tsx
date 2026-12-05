@@ -1,6 +1,12 @@
+import type { Metadata } from "next";
 import { gameRepository } from "@/db";
 import { HallView } from "@/components/hall/hall-view";
 import type { ScoreRow } from "@/db/types";
+
+export const metadata: Metadata = {
+  title: "Salón de la Fama",
+  description: "Los mejores puntajes de cada juego de Arcade Vault.",
+};
 
 export default async function SalonPage() {
   const games = await gameRepository.getGames();
