@@ -9,18 +9,21 @@ const pixel = Press_Start_2P({
   variable: "--font-pixel",
   weight: "400",
   subsets: ["latin"],
+  adjustFontFallback: false,
 });
 
 const jetbrains = JetBrains_Mono({
   variable: "--font-jetbrains",
   weight: ["400", "500", "700"],
   subsets: ["latin"],
+  adjustFontFallback: false,
 });
 
 const courier = Courier_Prime({
   variable: "--font-courier",
   weight: ["400", "700"],
   subsets: ["latin"],
+  adjustFontFallback: false,
 });
 
 export const metadata: Metadata = {
